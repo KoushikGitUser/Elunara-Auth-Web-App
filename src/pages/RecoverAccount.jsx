@@ -4,7 +4,7 @@ import { useParams } from "react-router-dom";
 export default function RecoverAccount() {
   const { recoveryToken } = useParams();
   useEffect(() => {
-    window.location.href = `elunara://changepass/${recoveryToken}/token`;
+    window.location.href = `elunara://changepass/${recoveryToken}/token`;    
   }, [recoveryToken]);
 
   return (
